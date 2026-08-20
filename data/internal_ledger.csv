@@ -1,0 +1,21 @@
+ledger_id,date,description,amount,type
+LDG001,2026-08-01,Vendor Payment - MedSupply Co,-45000,debit
+LDG002,2026-08-02,Customer Payment - Apollo Hospitals,120000,credit
+LDG003,2026-08-03,Payroll Transfer,-320000,debit
+LDG004,2026-08-04,Vendor Payment - LogiFreight Intl,-18500,debit
+LDG005,2026-08-05,Customer Payment - Manipal Diagnostics,85000,credit
+LDG006,2026-08-06,Reimbursement - S. Rao Travel,-6200,debit
+LDG007,2026-08-07,Vendor Payment - CircuitTech Components,-91000,debit
+LDG008,2026-08-08,Customer Payment - Fortis Labs,64000,credit
+LDG010,2026-08-10,Vendor Payment - PackagingPro,-13750,debit
+LDG011,2026-08-11,Customer Payment - Narayana Health,110000,credit
+LDG012,2026-08-12,Reimbursement - A. Iyer Travel,-4800,debit
+LDG013,2026-08-13,Vendor Payment - MedSupply Co,-27500,debit
+LDG013B,2026-08-13,Vendor Payment - MedSupply Co,-27500,debit
+LDG014,2026-08-14,Customer Payment - Apollo Hospitals,45000,credit
+LDG016,2026-08-16,Vendor Payment - CloudOps Services,-15000,debit
+LDG017,2026-08-17,Customer Payment - Max Healthcare,98000,credit
+LDG018,2026-08-18,Vendor Payment - LogiFreight Intl,-22300,debit
+LDG019,2026-08-19,Payroll Transfer,-310000,debit
+LDG020,2026-08-19,Vendor Payment - OfficeEssentials,-8500,debit
+LDG021,2026-08-20,Vendor Payment - PrintHub Solutions,-3200,debit

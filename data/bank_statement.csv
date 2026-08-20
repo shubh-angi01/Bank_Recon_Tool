@@ -1,0 +1,21 @@
+transaction_id,date,description,amount,type
+BNK001,2026-08-01,Vendor Payment - MedSupply Co,-45000,debit
+BNK002,2026-08-02,Customer Payment - Apollo Hospitals,120000,credit
+BNK003,2026-08-03,Payroll Transfer,-320000,debit
+BNK004,2026-08-04,Vendor Payment - LogiFreight Intl,-18500,debit
+BNK005,2026-08-05,Customer Payment - Manipal Diagnostics,85000,credit
+BNK006,2026-08-06,Reimbursement - S. Rao Travel,-6200,debit
+BNK007,2026-08-07,Vendor Payment - CircuitTech Components,-92000,debit
+BNK008,2026-08-08,Customer Payment - Fortis Labs,64000,credit
+BNK009,2026-08-09,Bank Charges,-450,debit
+BNK010,2026-08-10,Vendor Payment - PackagingPro,-13750,debit
+BNK011,2026-08-11,Customer Payment - Narayana Health,110000,credit
+BNK012,2026-08-12,Reimbursement - A. Iyer Travel,-4800,debit
+BNK013,2026-08-13,Vendor Payment - MedSupply Co,-27500,debit
+BNK014,2026-08-14,Customer Payment - Apollo Hospitals,45000,credit
+BNK015,2026-08-15,Interest Credit,1200,credit
+BNK016,2026-08-16,Vendor Payment - CloudOps Services,-15000,debit
+BNK017,2026-08-17,Customer Payment - Max Healthcare,98000,credit
+BNK018,2026-08-18,Vendor Payment - LogiFreight Intl,-22300,debit
+BNK019,2026-08-19,Payroll Transfer,-310000,debit
+BNK020,2026-08-19,Vendor Payment - OfficeEssentials,-8900,debit

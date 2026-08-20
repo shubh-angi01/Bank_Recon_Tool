@@ -1,0 +1,23 @@
+bank_id,ledger_id,date,bank_desc,ledger_desc,bank_amount,ledger_amount,status,notes
+BNK001,LDG001,2026-08-01,Vendor Payment - MedSupply Co,Vendor Payment - MedSupply Co,-45000.0,-45000.0,MATCHED,
+BNK002,LDG002,2026-08-02,Customer Payment - Apollo Hospitals,Customer Payment - Apollo Hospitals,120000.0,120000.0,MATCHED,
+BNK003,LDG003,2026-08-03,Payroll Transfer,Payroll Transfer,-320000.0,-320000.0,MATCHED,
+BNK004,LDG004,2026-08-04,Vendor Payment - LogiFreight Intl,Vendor Payment - LogiFreight Intl,-18500.0,-18500.0,MATCHED,
+BNK005,LDG005,2026-08-05,Customer Payment - Manipal Diagnostics,Customer Payment - Manipal Diagnostics,85000.0,85000.0,MATCHED,
+BNK006,LDG006,2026-08-06,Reimbursement - S. Rao Travel,Reimbursement - S. Rao Travel,-6200.0,-6200.0,MATCHED,
+BNK007,LDG007,2026-08-07,Vendor Payment - CircuitTech Components,Vendor Payment - CircuitTech Components,-92000.0,-91000.0,AMOUNT MISMATCH,Difference of -1000
+BNK008,LDG008,2026-08-08,Customer Payment - Fortis Labs,Customer Payment - Fortis Labs,64000.0,64000.0,MATCHED,
+BNK009,,2026-08-09,Bank Charges,,-450.0,,MISSING IN LEDGER,Present in bank statement but not recorded internally
+BNK010,LDG010,2026-08-10,Vendor Payment - PackagingPro,Vendor Payment - PackagingPro,-13750.0,-13750.0,MATCHED,
+BNK011,LDG011,2026-08-11,Customer Payment - Narayana Health,Customer Payment - Narayana Health,110000.0,110000.0,MATCHED,
+BNK012,LDG012,2026-08-12,Reimbursement - A. Iyer Travel,Reimbursement - A. Iyer Travel,-4800.0,-4800.0,MATCHED,
+BNK013,LDG013,2026-08-13,Vendor Payment - MedSupply Co,Vendor Payment - MedSupply Co,-27500.0,-27500.0,MATCHED,
+BNK014,LDG014,2026-08-14,Customer Payment - Apollo Hospitals,Customer Payment - Apollo Hospitals,45000.0,45000.0,MATCHED,
+BNK015,,2026-08-15,Interest Credit,,1200.0,,MISSING IN LEDGER,Present in bank statement but not recorded internally
+BNK016,LDG016,2026-08-16,Vendor Payment - CloudOps Services,Vendor Payment - CloudOps Services,-15000.0,-15000.0,MATCHED,
+BNK017,LDG017,2026-08-17,Customer Payment - Max Healthcare,Customer Payment - Max Healthcare,98000.0,98000.0,MATCHED,
+BNK018,LDG018,2026-08-18,Vendor Payment - LogiFreight Intl,Vendor Payment - LogiFreight Intl,-22300.0,-22300.0,MATCHED,
+BNK019,LDG019,2026-08-19,Payroll Transfer,Payroll Transfer,-310000.0,-310000.0,MATCHED,
+BNK020,LDG020,2026-08-19,Vendor Payment - OfficeEssentials,Vendor Payment - OfficeEssentials,-8900.0,-8500.0,AMOUNT MISMATCH,Difference of -400
+,LDG013B,2026-08-13,,Vendor Payment - MedSupply Co,,-27500.0,MISSING IN BANK / POSSIBLE DUPLICATE,Recorded internally but no matching bank transaction found
+,LDG021,2026-08-20,,Vendor Payment - PrintHub Solutions,,-3200.0,MISSING IN BANK / POSSIBLE DUPLICATE,Recorded internally but no matching bank transaction found
